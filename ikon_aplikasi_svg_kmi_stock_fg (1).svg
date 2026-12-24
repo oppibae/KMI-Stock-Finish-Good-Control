@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+  <defs>
+    <linearGradient id="kmiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#kmiGrad)"/>
+  <path d="M22 57L64 26l42 31v42a7 7 0 01-7 7H76V72H52v34H29a7 7 0 01-7-7V57z" fill="#ffffff"/>
+  <rect x="55" y="76" width="18" height="18" rx="3" fill="#2563eb"/>
+  <path d="M55 83h18M64 76v7" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+</svg>
